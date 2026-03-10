@@ -170,6 +170,33 @@ Located at: `.github/ISSUE_TEMPLATE/feature_request.yml`
 
 Labels are automatically synced when `.github/labels.yml` is updated and pushed to main branch via GitHub Actions.
 
+### Automatic Issue Triage
+
+Issues are automatically triaged when opened or edited via GitHub Actions (`.github/workflows/issue-triage.yml`):
+
+**Automatic Actions:**
+- Component labels added based on title/body keywords
+- Type labels added (bug, enhancement, etc.)
+- Priority labels added for critical/urgent issues
+- Security issues automatically get high priority
+- Welcome comment added to new issues
+- `needs-triage` label removed when properly labeled
+
+**Manual Triage:**
+
+Use the triage script for manual review:
+
+```bash
+# List all issues needing triage
+./scripts/triage-issues.sh --list
+
+# Auto-triage based on keywords
+./scripts/triage-issues.sh --auto
+
+# Interactively triage specific issue
+./scripts/triage-issues.sh --issue 42
+```
+
 ## Milestones
 
 ### Version Milestones

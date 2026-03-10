@@ -203,14 +203,15 @@ docker-compose up -d
 
 We welcome contributions! 
 
-1. Check [existing issues](https://github.com/crashtechie/hytale-server/issues) or [create a new one](https://github.com/crashtechie/hytale-server/issues/new/choose)
-2. Fork the repository
-3. Create a feature branch: `git checkout -b feature/your-feature`
-4. Make your changes following the coding standards
-5. Test thoroughly
-6. Submit a pull request
+1. Review [feature documentation](docs/features/) for planned features
+2. Check [existing issues](https://github.com/crashtechie/hytale-server/issues) or [create a new one](https://github.com/crashtechie/hytale-server/issues/new/choose)
+3. Fork the repository
+4. Create a feature branch: `git checkout -b feature/your-feature`
+5. Make your changes following the coding standards
+6. Test thoroughly
+7. Submit a pull request
 
-See `.kiro/steering/development-workflow.md` for detailed guidelines and [docs/ISSUE_MANAGEMENT.md](docs/ISSUE_MANAGEMENT.md) for our issue workflow.
+See `.kiro/steering/development-workflow.md` for detailed guidelines, [docs/ISSUE_MANAGEMENT.md](docs/ISSUE_MANAGEMENT.md) for our issue workflow, and [docs/features/](docs/features/) for feature specifications.
 
 ## Versioning
 

@@ -110,14 +110,14 @@ jobs:
             if (hasTriageLabel) {
               const comment = `👋 Thanks for opening this issue!
 
-A maintainer will review and triage this issue soon. In the meantime:
+            A maintainer will review and triage this issue soon. In the meantime:
 
-- Please ensure you've provided all requested information
-- Check that you're using the latest version
-- Review our [documentation](https://github.com/${context.repo.owner}/${context.repo.repo}/wiki)
-- Search for [similar issues](https://github.com/${context.repo.owner}/${context.repo.repo}/issues)
+            - Please ensure you've provided all requested information
+            - Check that you're using the latest version
+            - Review our [documentation](https://github.com/${context.repo.owner}/${context.repo.repo}/wiki)
+            - Search for [similar issues](https://github.com/${context.repo.owner}/${context.repo.repo}/issues)
 
-For urgent security issues, please email: dsmith.techie+hytale-server@gmail.com`;
+            For urgent security issues, please email dsmith.techie+hytale-server@gmail.com`;
 
               await github.rest.issues.createComment({
                 owner: context.repo.owner,

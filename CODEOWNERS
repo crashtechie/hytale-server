@@ -1,0 +1,41 @@
+# Code Owners for Hytale Server Docker Project
+# 
+# This file defines individuals or teams responsible for code in this repository.
+# Code owners are automatically requested for review when someone opens a pull request
+# that modifies code they own.
+#
+# Learn more: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# Default owner for everything in the repo
+* @crashtechie
+
+# Docker configuration
+Dockerfile @crashtechie
+docker-compose*.yml @crashtechie
+.dockerignore @crashtechie
+
+# CI/CD workflows
+/.github/ @crashtechie
+/.github/workflows/ @crashtechie
+
+# Scripts
+/scripts/ @crashtechie
+
+# Documentation
+*.md @crashtechie
+/docs/ @crashtechie
+/wiki/ @crashtechie
+
+# Configuration
+.env.example @crashtechie
+/config/ @crashtechie
+
+# Kiro steering documents
+/.kiro/steering/ @crashtechie
+
+# Security-sensitive files
+CODEOWNERS @crashtechie
+LICENSE @crashtechie
+.gitignore @crashtechie
+
+# Contact: dsmith.techie@gmail.com

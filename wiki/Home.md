@@ -9,6 +9,7 @@ Welcome to the Hytale Server Docker project wiki! This documentation provides co
 - [Configuration Reference](Configuration-Reference)
 - [Docker Setup](Docker-Setup)
 - [Security Best Practices](Security-Best-Practices)
+- [Development Roadmap](Roadmap)
 - [Troubleshooting](Troubleshooting)
 - [FAQ](FAQ)
 
@@ -45,6 +46,7 @@ This project provides a production-ready Docker container for hosting Hytale gam
 - **[FAQ](FAQ)** - Frequently asked questions
 - **[API Reference](API-Reference)** - Server API documentation
 - **[Changelog](Changelog)** - Version history and updates
+- **[Development Roadmap](Roadmap)** - Project plans and future features
 
 ## Getting Help
 

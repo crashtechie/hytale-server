@@ -219,6 +219,10 @@ This project uses [Semantic Versioning](https://semver.org/):
 - MINOR version for new functionality
 - PATCH version for bug fixes
 
+See [CHANGELOG.md](CHANGELOG.md) for version history and [docs/ROADMAP.md](docs/ROADMAP.md) for future plans.
+- MINOR version for new functionality
+- PATCH version for bug fixes
+
 ## References
 
 - [Hytale Server Manual](https://support.hytale.com/hc/en-us/articles/45326769420827-Hytale-Server-Manual)

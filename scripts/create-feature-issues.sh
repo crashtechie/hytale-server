@@ -747,6 +747,54 @@ Create testing framework:
 - Roadmap: docs/ROADMAP.md"
 }
 
+# Get milestone number by title
+get_milestone_number() {
+    local milestone_title="$1"
+    gh api "repos/$REPO/milestones" --jq ".[] | select(.title == \"$milestone_title\") | .number" 2>/dev/null || echo ""
+}
+
+# Create milestone if it doesn't exist using API
+ensure_milestone() {
+    local milestone_title="$1"
+    local milestone_desc="$2"
+    local due_date="$3"
+    
+    local milestone_num=$(get_milestone_number "$milestone_title")
+    
+    if [ -z "$milestone_num" ]; then
+        print_info "Creating milestone: $milestone_title"
+        
+        local payload="{\"title\":\"$milestone_title\",\"description\":\"$milestone_desc\""
+        if [ -n "$due_date" ]; then
+            payload="$payload,\"due_on\":\"$due_date\""
+        fi
+        payload="$payload}"
+        
+        milestone_num=$(gh api "repos/$REPO/milestones" -X POST --input - <<< "$payload" --jq '.number' 2>/dev/null)
+        
+        if [ -n "$milestone_num" ]; then
+            print_success "Created milestone: $milestone_title (#$milestone_num)"
+        else
+            print_warning "Failed to create milestone: $milestone_title"
+        fi
+    fi
+    
+    echo "$milestone_num"
+}
+
+# Assign issue to milestone using API (workaround for gh cli limitation)
+assign_milestone() {
+    local issue_number="$1"
+    local milestone_number="$2"
+    
+    if [ -n "$milestone_number" ]; then
+        gh api "repos/$REPO/issues/$issue_number" \
+            -X PATCH \
+            -f milestone="$milestone_number" \
+            > /dev/null 2>&1
+    fi
+}
+
 # Create a single issue
 create_issue() {
     local title="$1"
@@ -764,16 +812,49 @@ create_issue() {
     
     print_info "Creating issue: $title"
     
-    # Create the issue
-    if gh issue create \
+    # Ensure milestone exists and get its number
+    local milestone_num=""
+    if [ -n "$milestone" ]; then
+        milestone_num=$(get_milestone_number "$milestone")
+        if [ -z "$milestone_num" ]; then
+            # Create milestone based on name
+            case "$milestone" in
+                "Core Infrastructure")
+                    milestone_num=$(ensure_milestone "Core Infrastructure" "Essential Docker setup and server integration" "2026-06-30T00:00:00Z")
+                    ;;
+                "Operations & Monitoring")
+                    milestone_num=$(ensure_milestone "Operations & Monitoring" "Logging, monitoring, and operational tools" "2026-09-30T00:00:00Z")
+                    ;;
+                "Security Hardening")
+                    milestone_num=$(ensure_milestone "Security Hardening" "Security enhancements and hardening" "2026-09-30T00:00:00Z")
+                    ;;
+                *)
+                    print_warning "Unknown milestone: $milestone"
+                    ;;
+            esac
+        fi
+    fi
+    
+    # Create the issue without milestone first (gh cli limitation)
+    local issue_url
+    issue_url=$(gh issue create \
         --repo "$REPO" \
         --title "$title" \
         --body "$body" \
-        --label "$labels" \
-        --milestone "$milestone" > /dev/null 2>&1; then
-        print_success "Created: $title"
+        --label "$labels" 2>&1)
+    
+    if [[ "$issue_url" =~ https://github.com/.*issues/([0-9]+) ]]; then
+        local issue_number="${BASH_REMATCH[1]}"
+        print_success "Created: $title (#$issue_number)"
+        
+        # Assign milestone using API if we have one
+        if [ -n "$milestone_num" ]; then
+            assign_milestone "$issue_number" "$milestone_num"
+            print_info "  Assigned to milestone: $milestone"
+        fi
     else
-        print_warning "Failed to create: $title (may already exist)"
+        print_error "Failed to create: $title"
+        print_error "  Error: $issue_url"
     fi
 }
 

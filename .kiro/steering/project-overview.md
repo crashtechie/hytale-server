@@ -1,4 +1,5 @@
 ---
+description: Project scope, boundaries, and reference documentation for the Hytale server Docker project
 inclusion: auto
 ---
 

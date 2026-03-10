@@ -1,4 +1,5 @@
 ---
+description: Git workflow, branching strategies, commit standards, and version control best practices
 inclusion: auto
 ---
 

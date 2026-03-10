@@ -1,4 +1,5 @@
 ---
+description: Security-first design principles for container security, secrets management, and runtime protection
 inclusion: auto
 ---
 

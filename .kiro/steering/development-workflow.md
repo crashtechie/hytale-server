@@ -1,4 +1,5 @@
 ---
+description: Development workflow standards including version control, CI/CD, testing, and release processes
 inclusion: auto
 ---
 

@@ -25,6 +25,9 @@ Desktop.ini
 .kiro/settings/
 .kiro/.state/
 
+# Wiki (keep wiki/ directory but ignore temporary wiki clone)
+/tmp/hytale-server-wiki-*
+
 # Dependencies
 node_modules/
 vendor/

@@ -1,4 +1,5 @@
 ---
+description: Hytale server implementation guidelines including configuration, Docker setup, and server management
 inclusion: auto
 fileMatchPattern: '*hytale*'
 ---

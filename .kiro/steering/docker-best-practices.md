@@ -1,4 +1,5 @@
 ---
+description: Docker and container best practices for building secure, efficient images
 inclusion: auto
 fileMatchPattern: 'Dockerfile*'
 ---

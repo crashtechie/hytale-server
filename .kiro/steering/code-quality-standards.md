@@ -1,4 +1,5 @@
 ---
+description: Code quality standards covering clean code principles, shell scripting, error handling, and logging
 inclusion: auto
 ---
 

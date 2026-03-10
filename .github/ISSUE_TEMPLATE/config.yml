@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Question or Discussion
+    url: https://github.com/crashtechie/hytale-server/discussions
+    about: Ask questions or discuss ideas with the community
+  - name: Security Vulnerability
+    url: mailto:dsmith.techie+hytale-server@gmail.com
+    about: Report security vulnerabilities privately via email
+  - name: Hytale Official Support
+    url: https://support.hytale.com/hc/en-us
+    about: Official Hytale game support and documentation

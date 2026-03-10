@@ -1,0 +1,142 @@
+# GitHub Issue Labels Configuration
+# This file defines all labels for the project
+# Can be synced using github-label-sync or manually created
+
+# Type Labels
+- name: bug
+  color: d73a4a
+  description: Something isn't working correctly
+
+- name: enhancement
+  color: a2eeef
+  description: New feature or request
+
+- name: documentation
+  color: 0075ca
+  description: Improvements or additions to documentation
+
+- name: security
+  color: ee0701
+  description: Security-related issue or enhancement
+
+- name: performance
+  color: fbca04
+  description: Performance improvement or optimization
+
+- name: refactor
+  color: d4c5f9
+  description: Code refactoring without behavior change
+
+# Priority Labels
+- name: priority:critical
+  color: b60205
+  description: Critical issue requiring immediate attention
+
+- name: priority:high
+  color: d93f0b
+  description: High priority issue
+
+- name: priority:medium
+  color: fbca04
+  description: Medium priority issue
+
+- name: priority:low
+  color: 0e8a16
+  description: Low priority issue
+
+# Status Labels
+- name: needs-triage
+  color: ededed
+  description: Needs initial review and categorization
+
+- name: needs-investigation
+  color: fef2c0
+  description: Requires further investigation
+
+- name: in-progress
+  color: c2e0c6
+  description: Currently being worked on
+
+- name: blocked
+  color: b60205
+  description: Blocked by another issue or external dependency
+
+- name: ready-for-review
+  color: 0e8a16
+  description: Ready for code review
+
+- name: needs-feedback
+  color: cc317c
+  description: Waiting for feedback from reporter or community
+
+# Resolution Labels
+- name: wontfix
+  color: ffffff
+  description: This will not be worked on
+
+- name: duplicate
+  color: cfd3d7
+  description: This issue already exists
+
+- name: invalid
+  color: e4e669
+  description: This doesn't seem right or is not applicable
+
+- name: help-wanted
+  color: 008672
+  description: Extra attention is needed from community
+
+- name: good-first-issue
+  color: 7057ff
+  description: Good for newcomers to the project
+
+# Component Labels
+- name: component:docker
+  color: 1d76db
+  description: Related to Docker or containerization
+
+- name: component:server
+  color: 5319e7
+  description: Related to Hytale server itself
+
+- name: component:scripts
+  color: bfd4f2
+  description: Related to management scripts
+
+- name: component:ci-cd
+  color: 0052cc
+  description: Related to CI/CD pipelines
+
+- name: component:wiki
+  color: 0075ca
+  description: Related to wiki documentation
+
+- name: component:backup
+  color: c5def5
+  description: Related to backup and recovery
+
+# Effort Labels
+- name: effort:small
+  color: c2e0c6
+  description: Small effort (< 1 day)
+
+- name: effort:medium
+  color: fbca04
+  description: Medium effort (1-3 days)
+
+- name: effort:large
+  color: d93f0b
+  description: Large effort (> 3 days)
+
+# Special Labels
+- name: breaking-change
+  color: b60205
+  description: Introduces breaking changes
+
+- name: dependencies
+  color: 0366d6
+  description: Pull requests that update dependencies
+
+- name: question
+  color: d876e3
+  description: Further information is requested

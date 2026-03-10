@@ -201,13 +201,16 @@ docker-compose up -d
 
 ### Contributing
 
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes following the coding standards
-4. Test thoroughly
-5. Submit a pull request
+We welcome contributions! 
 
-See `.kiro/steering/development-workflow.md` for detailed guidelines.
+1. Check [existing issues](https://github.com/crashtechie/hytale-server/issues) or [create a new one](https://github.com/crashtechie/hytale-server/issues/new/choose)
+2. Fork the repository
+3. Create a feature branch: `git checkout -b feature/your-feature`
+4. Make your changes following the coding standards
+5. Test thoroughly
+6. Submit a pull request
+
+See `.kiro/steering/development-workflow.md` for detailed guidelines and [docs/ISSUE_MANAGEMENT.md](docs/ISSUE_MANAGEMENT.md) for our issue workflow.
 
 ## Versioning
 
@@ -229,8 +232,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## Support
 
 For issues, questions, or contributions:
-- Email: dsmith.techie+hytale-server@gmail.com
-- Create an issue in the repository
+- 📧 Email: dsmith.techie+hytale-server@gmail.com
+- 🐛 [Report a Bug](https://github.com/crashtechie/hytale-server/issues/new/choose)
+- 💡 [Request a Feature](https://github.com/crashtechie/hytale-server/issues/new/choose)
+- 💬 [Discussions](https://github.com/crashtechie/hytale-server/discussions)
+- 📋 [View All Issues](https://github.com/crashtechie/hytale-server/issues)
 
 ## Acknowledgments
 
